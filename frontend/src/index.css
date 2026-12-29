@@ -1,0 +1,308 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  color: #263548;
+  background: #ffffff;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+/* Navigation */
+
+.topbar {
+  height: 65px;
+  padding: 0 4%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e8ebef;
+  background: white;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 15px;
+}
+
+.brand-icon {
+  width: 29px;
+  height: 29px;
+  background: #172b45;
+  color: white;
+  display: grid;
+  place-items: center;
+  border-radius: 5px;
+  font-weight: 700;
+}
+
+.navigation,
+.auth-buttons {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.navigation a,
+.auth-buttons a {
+  text-decoration: none;
+  color: #465365;
+  font-size: 13px;
+}
+
+.navigation a.active {
+  color: #172b45;
+  font-weight: 600;
+}
+
+.auth-buttons {
+  gap: 15px;
+}
+
+.auth-buttons button {
+  background: #172b45;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 9px 15px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* Main content */
+
+.main-content {
+  padding: 25px 4%;
+}
+
+.page-heading {
+  margin-bottom: 20px;
+}
+
+.page-heading h1 {
+  font-size: 23px;
+  margin: 0 0 6px;
+  font-weight: 600;
+}
+
+.page-heading p {
+  color: #778394;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* Route search */
+
+.route-search {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  align-items: end;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.location-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.location-field label {
+  font-size: 12px;
+  color: #455367;
+}
+
+.location-field input {
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid #dfe4e9;
+  border-radius: 5px;
+  outline: none;
+  font-size: 12px;
+  width: 100%;
+}
+
+.location-field input:focus {
+  border-color: #263d5a;
+}
+
+.search-button {
+  height: 40px;
+  padding: 0 18px;
+  background: #172b45;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* Map placeholder */
+
+.map-area {
+  height: 520px;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #e0e5e9;
+  border-radius: 6px;
+  background: #f0f2ee;
+}
+
+.map-placeholder {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.placeholder-icon {
+  font-size: 35px;
+  color: #8190a0;
+  margin-bottom: 10px;
+}
+
+.map-placeholder h2 {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0 0 8px;
+  color: #455367;
+}
+
+.map-placeholder p {
+  font-size: 12px;
+  color: #84909b;
+  max-width: 350px;
+  line-height: 1.6;
+}
+
+.map-controls {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.map-controls button {
+  width: 34px;
+  height: 34px;
+  background: white;
+  border: 1px solid #dfe4e9;
+  border-radius: 4px;
+  color: #526174;
+  cursor: pointer;
+}
+
+.map-attribution {
+  position: absolute;
+  bottom: 8px;
+  right: 12px;
+  font-size: 10px;
+  color: #89939d;
+}
+
+/* Map key */
+
+.map-footer {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 12px 2px;
+  font-size: 11px;
+  color: #687586;
+}
+
+.map-footer strong {
+  color: #344256;
+}
+
+.map-footer span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.landslide {
+  background: #e66b35;
+}
+
+.flood {
+  background: #3688d8;
+}
+
+.blockage {
+  background: #d94b4b;
+}
+
+.current {
+  background: #3688d8;
+}
+
+/* Responsive design */
+
+@media (max-width: 700px) {
+  .topbar {
+    height: auto;
+    padding: 15px 4%;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .navigation {
+    order: 3;
+    width: 100%;
+    gap: 18px;
+  }
+
+  .navigation a {
+    font-size: 11px;
+  }
+
+  .main-content {
+    padding: 22px 4%;
+  }
+
+  .route-search {
+    grid-template-columns: 1fr;
+  }
+
+  .search-button {
+    width: 100%;
+  }
+
+  .map-area {
+    height: 400px;
+  }
+
+  .map-footer {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}

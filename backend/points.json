@@ -1,0 +1,688 @@
+[
+  {
+    "title": "Kathmandu: Windstorm",
+    "lat": 27.72153,
+    "lon": 85.31117,
+    "date": "2026-03-13",
+    "details": "Strong winds causing damage near Kathmandu. (Sample data)"
+  },
+  {
+    "title": "Lalitpur: Cold wave",
+    "lat": 27.66948,
+    "lon": 85.33629,
+    "date": "2026-01-12",
+    "details": "Severe cold affecting residents near Lalitpur. (Sample data)"
+  },
+  {
+    "title": "Bhaktapur: Earthquake",
+    "lat": 27.66901,
+    "lon": 85.4171,
+    "date": "2026-01-03",
+    "details": "Ground shaking felt near Bhaktapur. (Sample data)"
+  },
+  {
+    "title": "Pokhara: Flood",
+    "lat": 28.21981,
+    "lon": 83.97371,
+    "date": "2026-09-02",
+    "details": "River flooding reported near Pokhara. (Sample data)"
+  },
+  {
+    "title": "Biratnagar: Earthquake",
+    "lat": 26.45749,
+    "lon": 87.25686,
+    "date": "2026-11-21",
+    "details": "Ground shaking felt near Biratnagar. (Sample data)"
+  },
+  {
+    "title": "Dharan: Lightning",
+    "lat": 26.7984,
+    "lon": 87.29375,
+    "date": "2026-04-08",
+    "details": "Lightning strike reported near Dharan. (Sample data)"
+  },
+  {
+    "title": "Itahari: Forest fire",
+    "lat": 26.66522,
+    "lon": 87.27413,
+    "date": "2026-04-05",
+    "details": "Forest fire spreading near Itahari. (Sample data)"
+  },
+  {
+    "title": "Birgunj: Cold wave",
+    "lat": 27.01245,
+    "lon": 84.88117,
+    "date": "2026-01-04",
+    "details": "Severe cold affecting residents near Birgunj. (Sample data)"
+  },
+  {
+    "title": "Bharatpur: Windstorm",
+    "lat": 27.68936,
+    "lon": 84.43493,
+    "date": "2026-03-18",
+    "details": "Strong winds causing damage near Bharatpur. (Sample data)"
+  },
+  {
+    "title": "Hetauda: Earthquake",
+    "lat": 27.42895,
+    "lon": 85.04032,
+    "date": "2026-08-22",
+    "details": "Ground shaking felt near Hetauda. (Sample data)"
+  },
+  {
+    "title": "Butwal: Hailstorm",
+    "lat": 27.69585,
+    "lon": 83.44045,
+    "date": "2026-05-15",
+    "details": "Hail damage reported near Butwal. (Sample data)"
+  },
+  {
+    "title": "Nepalgunj: Inundation",
+    "lat": 28.04232,
+    "lon": 81.61923,
+    "date": "2026-09-25",
+    "details": "Settlements under water near Nepalgunj. (Sample data)"
+  },
+  {
+    "title": "Dhangadhi: Cold wave",
+    "lat": 28.70088,
+    "lon": 80.58664,
+    "date": "2026-12-11",
+    "details": "Severe cold affecting residents near Dhangadhi. (Sample data)"
+  },
+  {
+    "title": "Mahendranagar: Flood",
+    "lat": 28.96154,
+    "lon": 80.18471,
+    "date": "2026-06-17",
+    "details": "River flooding reported near Mahendranagar. (Sample data)"
+  },
+  {
+    "title": "Janakpur: Inundation",
+    "lat": 26.71518,
+    "lon": 85.93005,
+    "date": "2026-08-14",
+    "details": "Settlements under water near Janakpur. (Sample data)"
+  },
+  {
+    "title": "Dhankuta: Cold wave",
+    "lat": 26.98886,
+    "lon": 87.35283,
+    "date": "2026-12-11",
+    "details": "Severe cold affecting residents near Dhankuta. (Sample data)"
+  },
+  {
+    "title": "Ilam: Hailstorm",
+    "lat": 26.89881,
+    "lon": 87.9211,
+    "date": "2026-03-27",
+    "details": "Hail damage reported near Ilam. (Sample data)"
+  },
+  {
+    "title": "Banepa: Flood",
+    "lat": 27.63604,
+    "lon": 85.52541,
+    "date": "2026-06-24",
+    "details": "River flooding reported near Banepa. (Sample data)"
+  },
+  {
+    "title": "Mugling: Hailstorm",
+    "lat": 27.85157,
+    "lon": 84.56306,
+    "date": "2026-04-23",
+    "details": "Hail damage reported near Mugling. (Sample data)"
+  },
+  {
+    "title": "Tansen: Landslide",
+    "lat": 27.85704,
+    "lon": 83.53551,
+    "date": "2026-09-12",
+    "details": "Landslide reported near Tansen. (Sample data)"
+  },
+  {
+    "title": "Surkhet: Landslide",
+    "lat": 28.59462,
+    "lon": 81.64315,
+    "date": "2026-07-25",
+    "details": "Landslide reported near Surkhet. (Sample data)"
+  },
+  {
+    "title": "Baglung: Lightning",
+    "lat": 28.2719,
+    "lon": 83.57999,
+    "date": "2026-05-28",
+    "details": "Lightning strike reported near Baglung. (Sample data)"
+  },
+  {
+    "title": "Charikot: Lightning",
+    "lat": 27.6795,
+    "lon": 86.05658,
+    "date": "2026-06-09",
+    "details": "Lightning strike reported near Charikot. (Sample data)"
+  },
+  {
+    "title": "Damauli: Cold wave",
+    "lat": 27.97546,
+    "lon": 84.26176,
+    "date": "2026-12-23",
+    "details": "Severe cold affecting residents near Damauli. (Sample data)"
+  },
+  {
+    "title": "Gorkha: Lightning",
+    "lat": 27.98749,
+    "lon": 84.61654,
+    "date": "2026-04-05",
+    "details": "Lightning strike reported near Gorkha. (Sample data)"
+  },
+  {
+    "title": "Kathmandu: Earthquake",
+    "lat": 27.72693,
+    "lon": 85.31447,
+    "date": "2026-01-16",
+    "details": "Ground shaking felt near Kathmandu. (Sample data)"
+  },
+  {
+    "title": "Lalitpur: Forest fire",
+    "lat": 27.66457,
+    "lon": 85.32008,
+    "date": "2026-03-05",
+    "details": "Forest fire spreading near Lalitpur. (Sample data)"
+  },
+  {
+    "title": "Bhaktapur: Windstorm",
+    "lat": 27.68178,
+    "lon": 85.44351,
+    "date": "2026-03-23",
+    "details": "Strong winds causing damage near Bhaktapur. (Sample data)"
+  },
+  {
+    "title": "Pokhara: Landslide",
+    "lat": 28.2184,
+    "lon": 83.99624,
+    "date": "2026-09-28",
+    "details": "Landslide reported near Pokhara. (Sample data)"
+  },
+  {
+    "title": "Biratnagar: Cold wave",
+    "lat": 26.45197,
+    "lon": 87.25811,
+    "date": "2026-12-13",
+    "details": "Severe cold affecting residents near Biratnagar. (Sample data)"
+  },
+  {
+    "title": "Dharan: Lightning",
+    "lat": 26.79902,
+    "lon": 87.27426,
+    "date": "2026-04-07",
+    "details": "Lightning strike reported near Dharan. (Sample data)"
+  },
+  {
+    "title": "Itahari: Inundation",
+    "lat": 26.66702,
+    "lon": 87.26007,
+    "date": "2026-07-11",
+    "details": "Settlements under water near Itahari. (Sample data)"
+  },
+  {
+    "title": "Birgunj: Inundation",
+    "lat": 27.02347,
+    "lon": 84.88041,
+    "date": "2026-09-04",
+    "details": "Settlements under water near Birgunj. (Sample data)"
+  },
+  {
+    "title": "Bharatpur: Flood",
+    "lat": 27.67929,
+    "lon": 84.43703,
+    "date": "2026-07-20",
+    "details": "River flooding reported near Bharatpur. (Sample data)"
+  },
+  {
+    "title": "Hetauda: Windstorm",
+    "lat": 27.42722,
+    "lon": 85.02046,
+    "date": "2026-05-12",
+    "details": "Strong winds causing damage near Hetauda. (Sample data)"
+  },
+  {
+    "title": "Butwal: Hailstorm",
+    "lat": 27.69952,
+    "lon": 83.43558,
+    "date": "2026-04-16",
+    "details": "Hail damage reported near Butwal. (Sample data)"
+  },
+  {
+    "title": "Nepalgunj: Flood",
+    "lat": 28.04294,
+    "lon": 81.62687,
+    "date": "2026-08-24",
+    "details": "River flooding reported near Nepalgunj. (Sample data)"
+  },
+  {
+    "title": "Dhangadhi: Inundation",
+    "lat": 28.68516,
+    "lon": 80.60656,
+    "date": "2026-09-01",
+    "details": "Settlements under water near Dhangadhi. (Sample data)"
+  },
+  {
+    "title": "Mahendranagar: Windstorm",
+    "lat": 28.9653,
+    "lon": 80.16281,
+    "date": "2026-03-23",
+    "details": "Strong winds causing damage near Mahendranagar. (Sample data)"
+  },
+  {
+    "title": "Janakpur: Cold wave",
+    "lat": 26.7399,
+    "lon": 85.93089,
+    "date": "2026-12-21",
+    "details": "Severe cold affecting residents near Janakpur. (Sample data)"
+  },
+  {
+    "title": "Dhankuta: Forest fire",
+    "lat": 26.99525,
+    "lon": 87.34567,
+    "date": "2026-05-12",
+    "details": "Forest fire spreading near Dhankuta. (Sample data)"
+  },
+  {
+    "title": "Ilam: Earthquake",
+    "lat": 26.91937,
+    "lon": 87.92289,
+    "date": "2026-09-18",
+    "details": "Ground shaking felt near Ilam. (Sample data)"
+  },
+  {
+    "title": "Banepa: Earthquake",
+    "lat": 27.63865,
+    "lon": 85.52875,
+    "date": "2026-10-26",
+    "details": "Ground shaking felt near Banepa. (Sample data)"
+  },
+  {
+    "title": "Mugling: Earthquake",
+    "lat": 27.85202,
+    "lon": 84.5671,
+    "date": "2026-04-27",
+    "details": "Ground shaking felt near Mugling. (Sample data)"
+  },
+  {
+    "title": "Tansen: Earthquake",
+    "lat": 27.86267,
+    "lon": 83.53287,
+    "date": "2026-09-16",
+    "details": "Ground shaking felt near Tansen. (Sample data)"
+  },
+  {
+    "title": "Surkhet: Landslide",
+    "lat": 28.59378,
+    "lon": 81.64178,
+    "date": "2026-08-16",
+    "details": "Landslide reported near Surkhet. (Sample data)"
+  },
+  {
+    "title": "Baglung: Windstorm",
+    "lat": 28.28511,
+    "lon": 83.60464,
+    "date": "2026-04-26",
+    "details": "Strong winds causing damage near Baglung. (Sample data)"
+  },
+  {
+    "title": "Charikot: Windstorm",
+    "lat": 27.65606,
+    "lon": 86.0461,
+    "date": "2026-03-08",
+    "details": "Strong winds causing damage near Charikot. (Sample data)"
+  },
+  {
+    "title": "Damauli: Windstorm",
+    "lat": 27.98172,
+    "lon": 84.27801,
+    "date": "2026-03-16",
+    "details": "Strong winds causing damage near Damauli. (Sample data)"
+  },
+  {
+    "title": "Gorkha: Landslide",
+    "lat": 27.99532,
+    "lon": 84.63129,
+    "date": "2026-09-21",
+    "details": "Landslide reported near Gorkha. (Sample data)"
+  },
+  {
+    "title": "Kathmandu: Flood",
+    "lat": 27.72334,
+    "lon": 85.31498,
+    "date": "2026-09-26",
+    "details": "River flooding reported near Kathmandu. (Sample data)"
+  },
+  {
+    "title": "Lalitpur: Inundation",
+    "lat": 27.67108,
+    "lon": 85.3116,
+    "date": "2026-08-26",
+    "details": "Settlements under water near Lalitpur. (Sample data)"
+  },
+  {
+    "title": "Bhaktapur: Lightning",
+    "lat": 27.6783,
+    "lon": 85.41755,
+    "date": "2026-05-13",
+    "details": "Lightning strike reported near Bhaktapur. (Sample data)"
+  },
+  {
+    "title": "Pokhara: Inundation",
+    "lat": 28.19583,
+    "lon": 83.98772,
+    "date": "2026-07-05",
+    "details": "Settlements under water near Pokhara. (Sample data)"
+  },
+  {
+    "title": "Biratnagar: Hailstorm",
+    "lat": 26.45835,
+    "lon": 87.27288,
+    "date": "2026-05-05",
+    "details": "Hail damage reported near Biratnagar. (Sample data)"
+  },
+  {
+    "title": "Dharan: Hailstorm",
+    "lat": 26.80168,
+    "lon": 87.28445,
+    "date": "2026-05-12",
+    "details": "Hail damage reported near Dharan. (Sample data)"
+  },
+  {
+    "title": "Itahari: Landslide",
+    "lat": 26.67813,
+    "lon": 87.27649,
+    "date": "2026-06-26",
+    "details": "Landslide reported near Itahari. (Sample data)"
+  },
+  {
+    "title": "Birgunj: Cold wave",
+    "lat": 27.0246,
+    "lon": 84.86784,
+    "date": "2026-01-14",
+    "details": "Severe cold affecting residents near Birgunj. (Sample data)"
+  },
+  {
+    "title": "Bharatpur: Earthquake",
+    "lat": 27.67438,
+    "lon": 84.43303,
+    "date": "2026-01-09",
+    "details": "Ground shaking felt near Bharatpur. (Sample data)"
+  },
+  {
+    "title": "Hetauda: Windstorm",
+    "lat": 27.42557,
+    "lon": 85.02093,
+    "date": "2026-04-18",
+    "details": "Strong winds causing damage near Hetauda. (Sample data)"
+  },
+  {
+    "title": "Butwal: Windstorm",
+    "lat": 27.7025,
+    "lon": 83.46013,
+    "date": "2026-04-22",
+    "details": "Strong winds causing damage near Butwal. (Sample data)"
+  },
+  {
+    "title": "Nepalgunj: Lightning",
+    "lat": 28.05095,
+    "lon": 81.61771,
+    "date": "2026-06-05",
+    "details": "Lightning strike reported near Nepalgunj. (Sample data)"
+  },
+  {
+    "title": "Dhangadhi: Landslide",
+    "lat": 28.68449,
+    "lon": 80.57812,
+    "date": "2026-09-25",
+    "details": "Landslide reported near Dhangadhi. (Sample data)"
+  },
+  {
+    "title": "Mahendranagar: Inundation",
+    "lat": 28.9632,
+    "lon": 80.18376,
+    "date": "2026-07-05",
+    "details": "Settlements under water near Mahendranagar. (Sample data)"
+  },
+  {
+    "title": "Janakpur: Cold wave",
+    "lat": 26.73447,
+    "lon": 85.92592,
+    "date": "2026-01-11",
+    "details": "Severe cold affecting residents near Janakpur. (Sample data)"
+  },
+  {
+    "title": "Dhankuta: Hailstorm",
+    "lat": 26.9697,
+    "lon": 87.34074,
+    "date": "2026-03-18",
+    "details": "Hail damage reported near Dhankuta. (Sample data)"
+  },
+  {
+    "title": "Ilam: Landslide",
+    "lat": 26.90957,
+    "lon": 87.91384,
+    "date": "2026-06-17",
+    "details": "Landslide reported near Ilam. (Sample data)"
+  },
+  {
+    "title": "Banepa: Flood",
+    "lat": 27.63338,
+    "lon": 85.52117,
+    "date": "2026-09-11",
+    "details": "River flooding reported near Banepa. (Sample data)"
+  },
+  {
+    "title": "Mugling: Cold wave",
+    "lat": 27.84832,
+    "lon": 84.55824,
+    "date": "2026-01-23",
+    "details": "Severe cold affecting residents near Mugling. (Sample data)"
+  },
+  {
+    "title": "Tansen: Hailstorm",
+    "lat": 27.87298,
+    "lon": 83.5583,
+    "date": "2026-05-08",
+    "details": "Hail damage reported near Tansen. (Sample data)"
+  },
+  {
+    "title": "Surkhet: Forest fire",
+    "lat": 28.6112,
+    "lon": 81.62511,
+    "date": "2026-05-07",
+    "details": "Forest fire spreading near Surkhet. (Sample data)"
+  },
+  {
+    "title": "Baglung: Flood",
+    "lat": 28.26648,
+    "lon": 83.59513,
+    "date": "2026-09-15",
+    "details": "River flooding reported near Baglung. (Sample data)"
+  },
+  {
+    "title": "Charikot: Lightning",
+    "lat": 27.67308,
+    "lon": 86.05552,
+    "date": "2026-04-07",
+    "details": "Lightning strike reported near Charikot. (Sample data)"
+  },
+  {
+    "title": "Damauli: Inundation",
+    "lat": 27.98281,
+    "lon": 84.25529,
+    "date": "2026-09-21",
+    "details": "Settlements under water near Damauli. (Sample data)"
+  },
+  {
+    "title": "Gorkha: Inundation",
+    "lat": 28.0074,
+    "lon": 84.61482,
+    "date": "2026-08-08",
+    "details": "Settlements under water near Gorkha. (Sample data)"
+  },
+  {
+    "title": "Kathmandu: Hailstorm",
+    "lat": 27.72697,
+    "lon": 85.31384,
+    "date": "2026-03-22",
+    "details": "Hail damage reported near Kathmandu. (Sample data)"
+  },
+  {
+    "title": "Lalitpur: Lightning",
+    "lat": 27.66217,
+    "lon": 85.31487,
+    "date": "2026-06-13",
+    "details": "Lightning strike reported near Lalitpur. (Sample data)"
+  },
+  {
+    "title": "Bhaktapur: Windstorm",
+    "lat": 27.66698,
+    "lon": 85.42514,
+    "date": "2026-03-24",
+    "details": "Strong winds causing damage near Bhaktapur. (Sample data)"
+  },
+  {
+    "title": "Pokhara: Hailstorm",
+    "lat": 28.19554,
+    "lon": 83.97994,
+    "date": "2026-04-23",
+    "details": "Hail damage reported near Pokhara. (Sample data)"
+  },
+  {
+    "title": "Biratnagar: Forest fire",
+    "lat": 26.44339,
+    "lon": 87.28256,
+    "date": "2026-05-03",
+    "details": "Forest fire spreading near Biratnagar. (Sample data)"
+  },
+  {
+    "title": "Dharan: Earthquake",
+    "lat": 26.80497,
+    "lon": 87.26919,
+    "date": "2026-02-03",
+    "details": "Ground shaking felt near Dharan. (Sample data)"
+  },
+  {
+    "title": "Itahari: Inundation",
+    "lat": 26.65289,
+    "lon": 87.26967,
+    "date": "2026-08-25",
+    "details": "Settlements under water near Itahari. (Sample data)"
+  },
+  {
+    "title": "Birgunj: Forest fire",
+    "lat": 27.0111,
+    "lon": 84.87744,
+    "date": "2026-04-05",
+    "details": "Forest fire spreading near Birgunj. (Sample data)"
+  },
+  {
+    "title": "Bharatpur: Hailstorm",
+    "lat": 27.67068,
+    "lon": 84.41973,
+    "date": "2026-05-11",
+    "details": "Hail damage reported near Bharatpur. (Sample data)"
+  },
+  {
+    "title": "Hetauda: Inundation",
+    "lat": 27.42107,
+    "lon": 85.0175,
+    "date": "2026-08-03",
+    "details": "Settlements under water near Hetauda. (Sample data)"
+  },
+  {
+    "title": "Butwal: Flood",
+    "lat": 27.70325,
+    "lon": 83.43967,
+    "date": "2026-08-03",
+    "details": "River flooding reported near Butwal. (Sample data)"
+  },
+  {
+    "title": "Nepalgunj: Forest fire",
+    "lat": 28.03535,
+    "lon": 81.63183,
+    "date": "2026-03-15",
+    "details": "Forest fire spreading near Nepalgunj. (Sample data)"
+  },
+  {
+    "title": "Dhangadhi: Lightning",
+    "lat": 28.68288,
+    "lon": 80.59381,
+    "date": "2026-05-20",
+    "details": "Lightning strike reported near Dhangadhi. (Sample data)"
+  },
+  {
+    "title": "Mahendranagar: Earthquake",
+    "lat": 28.95686,
+    "lon": 80.16743,
+    "date": "2026-02-06",
+    "details": "Ground shaking felt near Mahendranagar. (Sample data)"
+  },
+  {
+    "title": "Janakpur: Forest fire",
+    "lat": 26.72993,
+    "lon": 85.91618,
+    "date": "2026-05-10",
+    "details": "Forest fire spreading near Janakpur. (Sample data)"
+  },
+  {
+    "title": "Dhankuta: Hailstorm",
+    "lat": 26.97334,
+    "lon": 87.34541,
+    "date": "2026-05-22",
+    "details": "Hail damage reported near Dhankuta. (Sample data)"
+  },
+  {
+    "title": "Ilam: Landslide",
+    "lat": 26.89646,
+    "lon": 87.93499,
+    "date": "2026-08-02",
+    "details": "Landslide reported near Ilam. (Sample data)"
+  },
+  {
+    "title": "Banepa: Cold wave",
+    "lat": 27.62924,
+    "lon": 85.53404,
+    "date": "2026-01-17",
+    "details": "Severe cold affecting residents near Banepa. (Sample data)"
+  },
+  {
+    "title": "Mugling: Flood",
+    "lat": 27.85485,
+    "lon": 84.56804,
+    "date": "2026-09-22",
+    "details": "River flooding reported near Mugling. (Sample data)"
+  },
+  {
+    "title": "Tansen: Lightning",
+    "lat": 27.87263,
+    "lon": 83.56147,
+    "date": "2026-06-10",
+    "details": "Lightning strike reported near Tansen. (Sample data)"
+  },
+  {
+    "title": "Surkhet: Windstorm",
+    "lat": 28.61246,
+    "lon": 81.64287,
+    "date": "2026-03-27",
+    "details": "Strong winds causing damage near Surkhet. (Sample data)"
+  },
+  {
+    "title": "Baglung: Inundation",
+    "lat": 28.28646,
+    "lon": 83.60011,
+    "date": "2026-08-12",
+    "details": "Settlements under water near Baglung. (Sample data)"
+  },
+  {
+    "title": "Charikot: Landslide",
+    "lat": 27.67523,
+    "lon": 86.03967,
+    "date": "2026-06-21",
+    "details": "Landslide reported near Charikot. (Sample data)"
+  }
+]
