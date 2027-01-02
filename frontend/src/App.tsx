@@ -1,5 +1,6 @@
 
 import "./index.css";
+import MapView from "./components/MapView";
 
 function App() {
   return (
@@ -25,6 +26,8 @@ function App() {
 
       {/* Main content */}
       <main className="main-content">
+
+        {/* Page heading */}
         <section className="page-heading">
           <h1>Road warnings map</h1>
           <p>Check for road disruptions before you travel.</p>
@@ -36,7 +39,7 @@ function App() {
             <label>Starting location</label>
             <input
               type="text"
-              placeholder="◎  Current location"
+              placeholder="◎ Current location"
             />
           </div>
 
@@ -44,7 +47,7 @@ function App() {
             <label>Destination</label>
             <input
               type="text"
-              placeholder="⌕  Search for a place"
+              placeholder="⌕ Search for a place"
             />
           </div>
 
@@ -53,36 +56,36 @@ function App() {
           </button>
         </section>
 
-        {/* Map placeholder */}
+        {/* Interactive Map */}
         <section className="map-area" id="map">
-          <div className="map-placeholder">
-            <div className="placeholder-icon">⌖</div>
-            <h2>Map will appear here</h2>
-            <p>
-              The interactive Nepal road map will be integrated
-              in a later development stage.
-            </p>
-          </div>
-
-          <div className="map-controls">
-            <button>+</button>
-            <button>−</button>
-            <button>◎</button>
-          </div>
-
-          <div className="map-attribution">
-            Map integration coming soon
-          </div>
+          <MapView />
         </section>
 
         {/* Map key */}
         <footer className="map-footer">
           <strong>Map key</strong>
-          <span><i className="dot landslide"></i> Landslide</span>
-          <span><i className="dot flood"></i> Flood</span>
-          <span><i className="dot blockage"></i> Road blockage</span>
-          <span><i className="dot current"></i> Current location</span>
+
+          <span>
+            <i className="dot landslide"></i>
+            Landslide
+          </span>
+
+          <span>
+            <i className="dot flood"></i>
+            Flood
+          </span>
+
+          <span>
+            <i className="dot blockage"></i>
+            Road blockage
+          </span>
+
+          <span>
+            <i className="dot current"></i>
+            Current location
+          </span>
         </footer>
+
       </main>
     </div>
   );
